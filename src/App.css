@@ -118,39 +118,47 @@
   a {
     color: var(--text-h);
     font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
   }
+}
 
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
+.navbar-custom {
+  background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+  border-bottom: 3px solid #ffc107;
+}
 
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
+.nav-custom-link {
+  color: #fff;
+  font-weight: 600;
+}
 
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
+.nav-custom-link:hover {
+  color: #ffc107;
+}
+
+.card-custom {
+  border: 2px solid #0d6efd;
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.25);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(13, 110, 253, 0.35);
+}
+
+.card-custom-title {
+  color: #0d6efd;
+}
+
+.btn-custom {
+  background: linear-gradient(45deg, #ffc107 0%, #fd7e14 100%);
+  border: none;
+}
+
+.btn-custom:hover {
+  background: linear-gradient(45deg, #fd7e14 0%, #dc3545 100%);
 }
 
 #spacer {
@@ -167,7 +175,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
