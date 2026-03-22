@@ -1,7 +1,16 @@
-import "./App.css";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import NotesPage from "./pages/NotesPage";
+import ViewNotesPage from "./pages/ViewNotesPage";
 
 const App = () => {
-  return <div></div>;
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<NotesPage />} />
+        <Route path="/view" element={<ViewNotesPage />} />
+      </Routes>
+    </Router>
+  );
 };
 
 export default App;
