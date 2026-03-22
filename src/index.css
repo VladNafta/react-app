@@ -11,8 +11,8 @@
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -108,4 +108,45 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.product-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+  box-shadow:
+    rgba(0, 0, 0, 0.2) 0 12px 20px -3px,
+    rgba(0, 0, 0, 0.1) 0 6px 8px -2px;
+}
+
+.product-card.selected {
+  border-color: var(--accent);
+  background-color: var(--accent-bg);
+}
+
+.product-card h2 {
+  font-size: 1.5rem;
+  color: var(--text-h);
+}
+
+.product-card p {
+  margin: 8px 0;
+  color: var(--text);
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  max-width: 300px;
 }
